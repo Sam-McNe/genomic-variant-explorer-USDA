@@ -1,0 +1,14 @@
+config.R
+*.sqlite
+*.sqlite-journal
+*.bak
+*.vcf
+*.vcf.gz
+*.tbi
+*.fa
+*.fai
+*.gff3
+*.rds
+.Rhistory
+.RData
+.Rproj.user/
